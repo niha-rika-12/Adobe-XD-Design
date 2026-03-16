@@ -1,0 +1,426 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #F7F8F9;
+  font-family: 'Inter', sans-serif;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.browser-wrapper {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+}
+
+/* 1. INCREASED Top Navbar Division */
+.top-navbar {
+  height: 50px; /* Increased from 48px */
+  background: white;
+  border-bottom: 1px solid #E4E4E4;
+  display: flex;
+  align-items: center;
+  padding: 0 24px;
+}
+
+.breadcrumb {
+  display: flex;
+  align-items: center;
+  font-size: 16px;
+  color: #666;
+}
+
+/* 2. REDUCED Middle Part (Mobile Frame) */
+.center-viewport {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center; /* Centers frame vertically */
+  align-items: center;     /* Centers frame horizontally */
+  padding-bottom: 20px;
+}
+
+.mobile-box {
+  /* width: 267px;  
+  height: 550px;  */
+  width:280px;
+  height:560px;
+  background: whitesmoke;
+  border: 1px solid #EEE;
+  /* box-shadow: 0 10px 40px rgba(0,0,0,0.08); */
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start; /* Keeps text at the bottom of the frame */
+  padding: 20px;
+  border-radius: 0px;
+  border-color: rgb(206, 206, 246);
+  margin-bottom: 30px; /* Space between frame and bottom icons */
+}
+
+.landing-container {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  justify-content: flex-end; /* Keeps landing text at bottom */
+}
+/* TEXT AND CONTENT SIZES */
+.welcome-title {
+  font-size: 26px;
+  font-weight: 700;
+  color: #1D1D1D;
+  margin-bottom: 8px;
+  text-align: left;
+}
+
+.welcome-subtext {
+  font-size: 15px;
+  color: #1D1D1D;
+  opacity: 0.6;
+  margin-bottom: 30px;
+  text-align: left;
+  line-height: 1.4;
+}
+/* 3. CENTERED Bottom Icons */
+.bottom-icons-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  width: 100%;
+}
+
+.nav-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 20px;
+  color: #888;
+  display: flex;
+  align-items: center;
+}
+
+.page-text {
+  font-size: 14px;
+  color: #666;
+  font-weight: 500;
+}
+
+/* Typography inside the box */
+.welcome-title {
+  font-size: 24px;
+  font-weight: 700;
+  color: #1D1D1D;
+  margin-bottom: 6px;
+}
+
+.welcome-subtext {
+  font-size: 14px;
+  color: #1D1D1D;
+  opacity: 0.6;
+  margin-bottom: 25px;
+}
+
+.btn-purple {
+  width: 235px;
+  height: 33px;
+  background: #8146e8;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+  margin-bottom: 10px;
+  cursor: pointer;
+}
+
+.btn-light-purple {
+  width: 100%;
+  height: 44px;
+  background: #cbc0ff7c;
+  color: #1D1D1D;
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/*Content */
+.welcome-title {
+  font-size: 26px;
+  font-weight: 700;
+  color: #1D1D1D;
+  margin-bottom: 8px;
+  text-align:left;
+}
+
+.welcome-subtext {
+  font-size: 15px;
+  color: #1D1D1D;
+  opacity: 0.6;
+  margin-bottom: 30px;
+  text-align:left;
+  line-height: 1.4;
+}
+
+.btn-blue {
+  width: 235px;
+  height: 33px;
+  background: #742ddf; /* SOLID BLUE */
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+  margin-bottom: 12px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.btn-blue-light {
+  width: 235px;
+  height: 33px;
+  background: rgb(205, 204, 206); /* LIGHT BLUE SHADE */
+  color: rgba(0, 0, 0, 0.696);
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  font-size: 14px;
+}
+/* BUTTONS - BLUE THEME */
+.btn-blue {
+  width: 235px;
+  height:33px;
+  background: #742ddf; /* Primary Blue */
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+  margin-bottom: 12px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.btn-blue-light {
+  width: 235px;
+  height: 33px;
+  background:  rgb(205, 204, 206); /* Light Blue Shade */
+  color: rgba(0, 0, 0, 0.674);
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+/* BOTTOM NAVIGATION ICONS */
+.bottom-nav {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.nav-icon {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 18px;
+  color: #888;
+}
+.btn-blue, .btn-blue-light {
+  cursor: pointer; /* Makes the mouse turn into a hand */
+  transition: opacity 0.2s;
+}
+
+.btn-blue:active, .btn-blue-light:active {
+  opacity: 0.8; /* Makes the button look "pressed" */
+}
+/*Login CSS*/
+/* Login Specific Styles */
+.input-group {
+  position: relative;
+  margin-bottom: 22px;
+}
+
+.floating-label {
+  position: absolute;
+  top: -9px;
+  left: 12px;
+  background: white;
+  padding: 0 5px;
+  font-size: 11px;
+  color: #6C25FF;
+  z-index: 2;
+}
+
+.custom-input {
+  width: 100%;
+  height: 44px;
+  border: 1px solid #CBCBCB;
+  border-radius: 6px;
+  padding: 0 12px;
+  
+}
+
+.btn-login-submit {
+  width: 100%;
+  height: 44px;
+  background: #CBCBCB; /* Grey as per login screenshot */
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* .mobile-canvas {
+  width: 320px;
+  height: 560px;
+  background: #F9F9F9;
+  border: 1px solid #E0E0E0;
+  padding: 40px 20px; /* Padding at the top matches the real image */
+  /* display: flex;
+  flex-direction: column;
+  justify-content: flex-start; /* Content starts from top */
+  /* position: relative;
+}
+
+.content-start {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+} */ 
+
+/* Floating labels exactly as shown in the Login screenshot */
+.input-group {
+  position: relative;
+  margin-bottom: 25px;
+}
+
+.floating-label {
+  position: absolute;
+  top: -8px;
+  left: 10px;
+  background: #F9F9F9; /* Matches box background */
+  padding: 0 5px;
+  font-size: 12px;
+  color: #6C25FF; /* Purple color from image */
+  z-index: 2;
+}
+
+.custom-input {
+  width: 100%;
+  height: 45px;
+  border: 1px solid #CBCBCB;
+  border-radius: 6px;
+  padding: 0 12px;
+  background: transparent;
+}
+
+/* Button colors as per latest Screenshot */
+.btn-login-submit {
+  width: 100%;
+  height: 45px;
+  background: #CBCBCB; /* Grey color from Login screen pic */
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+
+/* ===== PROFILE PAGE ===== */
+
+.profile-container{
+  display:flex;
+  flex-direction:column;
+  width:100%;
+  height:100%;
+  background:#F7F8F9;
+}
+
+/* Account Settings header */
+.profile-header-white{
+  background:#ffffff;
+  padding:14px 16px;
+  border-bottom:1px solid #E5E5E5;
+}
+
+.settings-text{
+  font-size:15px;
+  font-weight:600;
+  color:#1D1D1D;
+}
+
+/* Body */
+.profile-body-content{
+  padding:16px;
+}
+
+/* Avatar + user info */
+.user-profile-header{
+  display:flex;
+  align-items:center;
+  gap:12px;
+  margin-bottom:12px;
+}
+
+/* Avatar */
+.avatar-wrapper{
+  position:relative;
+  width:56px;
+  height:56px;
+}
+
+.user-avatar-img{
+  width:100%;
+  height:100%;
+  border-radius:50%;
+  object-fit:cover;
+}
+
+/* Camera icon */
+.purple-camera-icon{
+  position:absolute;
+  bottom:-2px;
+  right:-2px;
+  width:18px;
+  height:18px;
+  background:#6C25FF;
+  border-radius:50%;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  border:2px solid white;
+}
+
+/* Name */
+.profile-user-name{
+  font-size:14px;
+  font-weight:600;
+  color:#1D1D1D;
+}
+
+/* Email */
+.profile-user-email{
+  font-size:12px;
+  color:#666;
+}
+
+/* Description text */
+.profile-description-text{
+  font-size:12px;
+  color:#666;
+  line-height:1.6;
+  margin-top:12px;
+}
+
+/* Dotted line */
+.dotted-separator{
+  border-bottom:1px dashed #DCDCDC;
+  margin-top:14px;
+}
